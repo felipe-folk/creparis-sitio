@@ -31,7 +31,7 @@ window.SITIO = {
   aviso: {
     activo: true,
     titulo: "Bienvenue",
-    subtitulo: "A Entrebosques",
+    subtitulo: "a Entrebosques",
     texto: "Creparís llega a Entre Bosques. Prepárate para disfrutar tus crepas favoritas en un nuevo espacio. Síguenos en redes sociales y entérate de todo primero.",
     foto: "img/home/entrebosques.jpg"
   }
