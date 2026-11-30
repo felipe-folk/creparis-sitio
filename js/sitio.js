@@ -204,3 +204,6 @@
   }), { rootMargin: "-45% 0px -50% 0px" });
   document.querySelectorAll(".cat").forEach((s) => obs.observe(s));
 })();
+
+/* Formularios: después de enviar, regresar a gracias.html del mismo sitio */
+document.querySelectorAll('input[name="_next"]').forEach((i) => { i.value = new URL("gracias.html", location.href).href; });

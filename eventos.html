@@ -38,9 +38,11 @@
         <h2 class="titulo-medio" data-anim="fade">Pedir información sobre eventos</h2>
         <p data-anim="float">Envíanos un mensaje para solicitar más información sobre cómo reservar tu evento.</p>
       </div>
-      <form class="formulario" name="eventos" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="gracias.html">
-          <input type="hidden" name="form-name" value="eventos">
-          <p hidden><label>No llenar: <input name="bot-field"></label></p>
+      <form class="formulario" name="eventos" method="POST" action="https://formsubmit.co/operacion@folk.mx">
+          <input type="hidden" name="_subject" value="Nuevo mensaje de Eventos (creparis.mx)">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://www.creparis.mx/gracias.html">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <label for="email">Email</label><input id="email" name="email" type="email" required>
           <label for="asunto">Asunto</label><input id="asunto" name="asunto" type="text">
           <label for="mensaje">Tu mensaje</label><textarea id="mensaje" name="mensaje" required></textarea>
