@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eventos | Creparís</title>
+<meta name="description" content="Estaciones de crepas para bautizos, baby showers, despedidas y cualquier celebración.">
+<meta property="og:title" content="Eventos | Creparís">
+<meta property="og:description" content="Estaciones de crepas para bautizos, baby showers, despedidas y cualquier celebración.">
+<meta property="og:image" content="img/home/mesa-crepas.jpg">
+<link rel="icon" href="img/marca/torre.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,600&family=Nunito+Sans:wght@300;400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script>document.documentElement.classList.add("anim")</script>
+</head>
+<body>
+
+<main>
+  <section class="banner"><div class="contenedor"><h1 data-anim="float">Eventos</h1><p class="lema" data-anim="float">Desde 2021</p></div></section>
+  <section class="seccion">
+    <div class="contenedor dos-col">
+      <div class="texto-largo" style="margin:0" data-anim="float">
+        <p>Desde el 2021 hemos sido parte de memorables celebraciones ya sea un bautizo, baby shower, despedida de soltera o cualquier evento que merezca un servicio personalizado que te garantice deleitar a tus invitados con una propuesta gastronómica única.</p>
+        <p>Imagina un despliegue encantador de estaciones de crepas, donde chefs expertos preparan delicias a medida con una amplia variedad de ingredientes frescos y sabrosos. Desde las opciones clásicas hasta las creaciones más innovadoras, cada crepa es una obra maestra culinaria que se adapta a los gustos de tus invitados.</p>
+        <p>Adaptamos nuestro servicio para satisfacer todas tus necesidades, desde la planificación hasta la ejecución, asegurándonos de que cada detalle contribuya a una experiencia gastronómica inolvidable. Celebra con estilo y sabor tu evento con esas personas que han estado contigo a cada paso.</p>
+      </div>
+      <div class="foto-redonda"><img src="img/eventos/1.jpg" alt="Evento Creparís"></div>
+    </div>
+  </section>
+  <section class="galeria" aria-label="Galería de eventos">
+    <img src="img/eventos/5.jpg" alt="" loading="lazy"><img src="img/eventos/2.jpg" alt="" loading="lazy"><img src="img/eventos/3.jpg" alt="" loading="lazy"><img src="img/eventos/4.jpg" alt="" loading="lazy"><img src="img/eventos/7.jpg" alt="" loading="lazy">
+  </section>
+  <section class="seccion clara">
+    <div class="contenedor dos-col">
+      <div>
+        <h2 class="titulo-medio" data-anim="fade">Pedir información sobre eventos</h2>
+        <p data-anim="float">Envíanos un mensaje para solicitar más información sobre cómo reservar tu evento.</p>
+      </div>
+      <form class="formulario" name="eventos" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="gracias.html">
+          <input type="hidden" name="form-name" value="eventos">
+          <p hidden><label>No llenar: <input name="bot-field"></label></p>
+          <label for="email">Email</label><input id="email" name="email" type="email" required>
+          <label for="asunto">Asunto</label><input id="asunto" name="asunto" type="text">
+          <label for="mensaje">Tu mensaje</label><textarea id="mensaje" name="mensaje" required></textarea>
+          <button class="boton oscuro" type="submit">Enviar</button>
+        </form>
+    </div>
+  </section>
+</main>
+
+<script src="datos/sitio.js"></script>
+<script src="js/sitio.js"></script>
+</body>
+</html>

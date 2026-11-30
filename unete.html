@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Únete | Creparís</title>
+<meta name="description" content="Únete al equipo de Creparís.">
+<meta property="og:title" content="Únete | Creparís">
+<meta property="og:description" content="Únete al equipo de Creparís.">
+<meta property="og:image" content="img/home/mesa-crepas.jpg">
+<link rel="icon" href="img/marca/torre.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,600&family=Nunito+Sans:wght@300;400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script>document.documentElement.classList.add("anim")</script>
+</head>
+<body>
+
+<main>
+  <section class="banner"><div class="contenedor"><h1 data-anim="float">Únete a nuestro equipo</h1></div></section>
+  <section class="seccion">
+    <div class="contenedor dos-col">
+      <div class="foto-redonda"><img src="img/unete/3.jpg" alt="Equipo Creparís"></div>
+      <div class="texto-largo" style="margin:0" data-anim="float">
+        <h2 class="titulo-medio">Únete a nuestro equipo de trabajo</h2>
+        <p>Únete a nuestro equipo, donde el buen ambiente es nuestra especialidad.</p>
+        <p>Disfruta de propinas generosas y un sueldo competitivo mientras creas delicias únicas.</p>
+        <p>¡Embárcate en una experiencia culinaria llena de sabor y satisfacción!</p>
+      </div>
+    </div>
+  </section>
+  <section class="seccion clara">
+    <div class="contenedor dos-col">
+      <div class="foto-redonda"><img src="img/unete/2.jpg" alt="Preparando una crepa" loading="lazy"></div>
+      <div>
+        <h2 class="titulo-medio" data-anim="float">Envíanos un mensaje</h2>
+        <p data-anim="float">Cuéntanos sobre la vacante en la que estás interesado(a).</p>
+        <form class="formulario" name="unete" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="gracias.html">
+          <input type="hidden" name="form-name" value="unete">
+          <p hidden><label>No llenar: <input name="bot-field"></label></p>
+          <label for="email">Email</label><input id="email" name="email" type="email" required>
+          <label for="asunto">Asunto</label><input id="asunto" name="asunto" type="text">
+          <label for="mensaje">Tu mensaje</label><textarea id="mensaje" name="mensaje" required></textarea>
+          <button class="boton oscuro" type="submit">Enviar</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="datos/sitio.js"></script>
+<script src="js/sitio.js"></script>
+</body>
+</html>
