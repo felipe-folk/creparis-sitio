@@ -140,11 +140,11 @@ window.MENU = [
         items: [
           { nombre: "Banane Sucrée", porcion: "295 grs", precio: 180, iconos: ["favorita"], foto: "img/menu/dulces-06.jpg",
             descripcion: "Rodajas de plátano macho caramelizado, coronado con nuez garapiñada y un toque de lechera y canela." },
-          { nombre: "Crêpe Suzette", porcion: "280 grs", precio: 150, foto: "img/menu/dulces-07.jpg",
+          { nombre: "Crêpe Suzette", porcion: "280 grs", precio: 160, foto: "img/menu/dulces-07.jpg",
             descripcion: "Clásico francés, nuestra deliciosa crepa bañada en salsa de naranja, coronada con supremas y ralladura de naranja." },
           { nombre: "La Femme d'Argent", porcion: "278 grs", precio: 180, iconos: ["favorita"], foto: "img/menu/dulces-08.jpg",
             descripcion: "Exquisita combinación de nutella con philadelphia, acompañada de manzana y almendras flameadas con licor de almendras." },
-          { nombre: "Crêpe Flamme", porcion: "320 grs · 50 ml", precio: 140, foto: "img/menu/dulces-09.jpg",
+          { nombre: "Crêpe Flamme", porcion: "320 grs · 50 ml", precio: 160, foto: "img/menu/dulces-09.jpg",
             descripcion: "Deliciosa base de nuestra tradicional crepa con queso philadelphia combinada con una fruta de tu elección cocida y caramelizada, con un toque de canela, flameada con brandy. Manzana, fresa, plátano, kiwi o durazno." },
           { nombre: "Peras al Tinto", porcion: "350 grs · 75 ml", precio: 180, foto: "img/menu/dulces-10.jpg",
             descripcion: "Medias lunas de peras tiernas, salseadas con una reducción de vino tinto, con un toque de queso de cabra para contrastar sabor y almendras fileteadas." },
@@ -234,13 +234,13 @@ window.MENU = [
           { nombre: "Tisanas", porcion: "Frío 350 ml · Caliente 250 ml", precio: 70, descripcion: "Frutos primavera: fresas, kiwi, arándano. Frutos del bosque: frambuesa, zarzamora, fresa, piña.", foto: "img/menu/frias-05.jpg" },
           { nombre: "Tisanas frappé", porcion: "350 ml", precio: 90, descripcion: "Frutos primavera: fresas, kiwi, arándano. Frutos del bosque: frambuesa, zarzamora, fresa, piña.", foto: "img/menu/frias-06.jpg" },
           { nombre: "Cold Brew", porcion: "300 ml", precio: 60, descripcion: "Vainilla o Citric (limón / naranja).", foto: "img/menu/frias-07.jpg" },
-          { nombre: "Soda italiana", porcion: "350 ml", precio: 65, descripcion: "Arándano / Mandarina / Manzana verde", foto: "img/menu/frias-08.jpg" },
+          { nombre: "Soda italiana", porcion: "350 ml", precio: 70, descripcion: "Arándano / Mandarina / Manzana verde", foto: "img/menu/frias-08.jpg" },
           { nombre: "Limonada", porcion: "450 ml", precio: 70, descripcion: "Mineral o natural.", foto: "img/menu/frias-09.jpg" },
           { nombre: "Naranjada", porcion: "450 ml", precio: 70, descripcion: "Mineral o natural." },
           { nombre: "Maracuyá", porcion: "450 ml", precio: 80, descripcion: "Mineral.", foto: "img/menu/frias-11.jpg" },
           { nombre: "Perrier", porcion: "330 ml", precio: 55, foto: "img/menu/frias-10.jpg" },
           { nombre: "Topochico", porcion: "355 ml", precio: 45, descripcion: "*Rusa (limón + sal) + $20" },
-          { nombre: "Chocomilk", porcion: "450 ml", precio: 60, foto: "img/menu/frias-12.jpg" },
+          { nombre: "Chocomilk", porcion: "450 ml", precio: 70, foto: "img/menu/frias-12.jpg" },
           { nombre: "Chai frío", porcion: "450 ml", precio: 80, foto: "img/menu/frias-13.jpg" }
         ]
       }
