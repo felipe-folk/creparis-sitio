@@ -21,5 +21,5 @@ Sitio propio que reemplaza al de Wix (creparis.mx). HTML + CSS sencillo, sin pro
 
 - El sitio vive en GitHub (`felipe-folk/creparis-sitio`, rama `main`) y se publica con GitHub Pages en www.creparis.mx.
 - Publicar = guardar el cambio en `main` (commit + push). GitHub lo pone en línea en 1–2 minutos.
-- Formularios de Eventos y Únete: FormSubmit → hola@creparis.mx.
+- Formularios de Eventos y Únete: FormSubmit → operacion@folk.mx.
 - DNS en Ionos: A @ y www → 185.199.108.153; MX Google (no tocar).
