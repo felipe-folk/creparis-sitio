@@ -72,6 +72,7 @@ p { margin: 0 0 1em; }
   font-family: var(--cuerpo); font-size: 12px; border: 1px solid currentColor;
   border-radius: 99px; padding: 4px 14px; white-space: nowrap; opacity: .8;
 }
+.encabezado .pastilla { background: #687868; color: #fff; border-color: transparent; opacity: 1; }
 .menu-boton { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
 .menu-boton span { display: block; width: 24px; height: 2px; background: var(--carbon); margin: 5px 0; transition: .25s; }
 
