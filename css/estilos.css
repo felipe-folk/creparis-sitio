@@ -76,16 +76,28 @@ p { margin: 0 0 1em; }
 .menu-boton span { display: block; width: 24px; height: 2px; background: var(--carbon); margin: 5px 0; transition: .25s; }
 
 @media (max-width: 960px) {
-  .encabezado .pastilla, .encabezado .redes { display: none; }
   .menu-boton { display: block; }
   .nav {
     position: fixed; inset: 84px 0 auto 0; flex-direction: column;
     background: var(--claro); padding: 16px 24px 28px; gap: 4px;
     border-bottom: 1px solid var(--linea);
-    transform: translateY(-120%); transition: transform .3s; z-index: -1;
+    transform: translateY(-10px); opacity: 0; visibility: hidden; pointer-events: none;
+    transition: transform .3s, opacity .3s, visibility .3s; z-index: 1;
   }
-  .nav.abierto { transform: none; }
+  .nav.abierto { transform: none; opacity: 1; visibility: visible; pointer-events: auto; }
   .nav a { width: 100%; text-align: center; padding: 14px; font-size: 13px; }
+}
+
+@media (max-width: 600px) {
+  .encabezado .contenedor { gap: 8px; height: 72px; width: calc(100% - 28px); }
+  .encabezado .logo img { height: 40px; }
+  .encabezado .contenedor > div { gap: 8px !important; }
+  .encabezado .pastilla { font-size: 10px; padding: 3px 9px; }
+  .encabezado .redes { gap: 5px; }
+  .encabezado .redes a { width: 26px; height: 26px; }
+  .encabezado .redes svg { width: 13px; height: 13px; }
+  .menu-boton { padding: 6px 2px 6px 4px; }
+  .nav { inset: 72px 0 auto 0; }
 }
 
 /* ---------- Botones ---------- */
@@ -227,6 +239,18 @@ p { margin: 0 0 1em; }
   flex: none; font-family: var(--label); font-size: 12px; letter-spacing: .12em; text-transform: uppercase;
   text-decoration: none; padding: 8px 16px; border-radius: 99px; border: 1px solid var(--linea); font-weight: 500;
 }
+.nav-flecha {
+  position: absolute; top: 0; bottom: 0; width: 64px; border: 0; padding: 0; cursor: pointer;
+  display: flex; align-items: center; color: var(--carbon);
+  opacity: 0; pointer-events: none; transition: opacity .25s;
+}
+.nav-flecha.der { right: 0; justify-content: flex-end; padding-right: 10px; background: linear-gradient(to right, rgba(233,231,230,0), rgb(233,231,230) 55%); }
+.nav-flecha.izq { left: 0; justify-content: flex-start; padding-left: 10px; background: linear-gradient(to left, rgba(233,231,230,0), rgb(233,231,230) 55%); }
+.nav-flecha.ver { opacity: 1; pointer-events: auto; }
+.nav-flecha svg { width: 26px; height: 26px; background: var(--blanco); border: 1px solid var(--linea); border-radius: 50%; padding: 5px; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+.nav-flecha.der.ver svg { animation: empuje 1.6s ease-in-out infinite; }
+@media (max-width: 600px) { .nav-menu { top: 72px; } }
+@keyframes empuje { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
 .nav-menu a.activo { background: var(--carbon); color: var(--blanco); border-color: var(--carbon); }
 
 .cat { padding: 80px 0 40px; scroll-margin-top: 150px; }

@@ -203,6 +203,28 @@
     });
   }), { rootMargin: "-45% 0px -50% 0px" });
   document.querySelectorAll(".cat").forEach((s) => obs.observe(s));
+
+  // Flechas que indican que hay más categorías al deslizar
+  const barra = document.getElementById("nav-menu");
+  const caja = barra.parentElement;
+  const flecha = (lado) => {
+    const b = document.createElement("button");
+    b.className = "nav-flecha " + lado;
+    b.setAttribute("aria-label", lado === "der" ? "Ver más categorías" : "Ver categorías anteriores");
+    b.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${lado === "der" ? "M9 5l7 7-7 7" : "M15 5l-7 7 7 7"}"/></svg>`;
+    b.addEventListener("click", () => barra.scrollBy({ left: (lado === "der" ? 1 : -1) * barra.clientWidth * 0.7, behavior: "smooth" }));
+    caja.appendChild(b);
+    return b;
+  };
+  const izq = flecha("izq"), der = flecha("der");
+  const revisar = () => {
+    const max = barra.scrollWidth - barra.clientWidth;
+    izq.classList.toggle("ver", barra.scrollLeft > 8);
+    der.classList.toggle("ver", barra.scrollLeft < max - 8);
+  };
+  barra.addEventListener("scroll", revisar, { passive: true });
+  addEventListener("resize", revisar);
+  revisar();
 })();
 
 /* Formularios: después de enviar, regresar a gracias.html del mismo sitio */
