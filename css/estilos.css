@@ -247,7 +247,7 @@ p { margin: 0 0 1em; }
 .nav-flecha.der { right: 0; justify-content: flex-end; padding-right: 10px; background: linear-gradient(to right, rgba(233,231,230,0), rgb(233,231,230) 55%); }
 .nav-flecha.izq { left: 0; justify-content: flex-start; padding-left: 10px; background: linear-gradient(to left, rgba(233,231,230,0), rgb(233,231,230) 55%); }
 .nav-flecha.ver { opacity: 1; pointer-events: auto; }
-.nav-flecha svg { width: 26px; height: 26px; background: var(--blanco); border: 1px solid var(--linea); border-radius: 50%; padding: 5px; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+.nav-flecha svg { width: 26px; height: 26px; background: var(--carbon); color: var(--blanco); border: 1px solid var(--carbon); border-radius: 50%; padding: 5px; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
 .nav-flecha.der.ver svg { animation: empuje 1.6s ease-in-out infinite; }
 @media (max-width: 600px) { .nav-menu { top: 72px; } }
 @keyframes empuje { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
