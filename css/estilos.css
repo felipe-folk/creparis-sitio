@@ -312,7 +312,8 @@ p { margin: 0 0 1em; }
 .platillo .precio { font-size: max(15px, 4.8cqw); font-weight: 700; }
 .platillo p { font-family: var(--cuerpo); font-weight: 300; font-size: max(12.5px, 3.55cqw); line-height: 1.38; margin: 2.4cqw 0 0; opacity: .95; }
 .platillo .iconos svg, .platillo .iconos .ico { width: max(16px, 5cqw); height: max(16px, 5cqw); }
-.platillo .iconos { margin: 0; align-self: center; }
+.platillo .iconos { margin: 0; align-self: baseline; display: inline-flex; gap: 1.2cqw; line-height: 0; }
+.platillo .iconos .ico { transform: translateY(var(--ico-y, 18%)); }
 /* crepas, dulces, entradas: centrado, nombre en mayúsculas */
 .platillo.centrado .info { text-align: center; }
 .platillo.centrado .cabeza { justify-content: center; flex-wrap: wrap; }
