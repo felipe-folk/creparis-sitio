@@ -19,9 +19,9 @@
     instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
     facebook: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg>',
     tiktok: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.2 1.8 3.6 4 3.8v3.3c-1.5 0-2.9-.4-4-1.2v6.3a6 6 0 1 1-6-6h.5v3.4a2.6 2.6 0 1 0 2.1 2.6V3z"/></svg>',
-    queso: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 13 20 6l9 7v13H3z"/><path d="M3 13h26"/><circle cx="9" cy="19" r="1.8"/><circle cx="16" cy="22" r="1.5"/><circle cx="22" cy="18" r="1.8"/></svg>',
-    hoja: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 27 26 6"/><path d="M8 24c-3-4-3-9 1-12 1 2 3 3 5 2 0-3 2-5 5-6 0 2 1 4 3 4 2 0 4 2 4 4-2 0-3 2-2 4-3 0-5 2-5 5-2 0-4 2-3 4-3 0-6-1-8-5z"/></svg>',
-    favorita: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="m18 3 2.6 5.6 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.4 2.9 1.1-6-4.4-4.2 6-.8z"/><path d="M8 18c-2 2-3 5-2 8 1 2 3 3 5 3M11 22l2 3 4-5"/></svg>'
+    queso: '<i class="ico ico-queso"></i>',
+    hoja: '<i class="ico ico-hoja"></i>',
+    favorita: '<i class="ico ico-favorita"></i>'
   };
   const $ = (h) => { const t = document.createElement("template"); t.innerHTML = h.trim(); return t.content; };
   const precio = (n) => `<span class="precio"><sup>$</sup>${n}</span>`;
@@ -150,7 +150,7 @@
             <img src="${i.foto}" alt="${i.nombre}" loading="lazy">
             <div class="info">
               ${estilo === "linea"
-                ? `<div class="cabeza"><h4>${i.nombre}</h4>${i.porcion ? `<span class="porcion">(${i.porcion})</span>` : ""}<span class="raya"></span>${precio(i.precio)}</div>`
+                ? [i, ...(i.mas || [])].map((r) => `<div class="cabeza"><h4>${r.nombre}</h4>${r.porcion ? `<span class="porcion">(${r.porcion})</span>` : ""}<span class="raya"></span>${precio(r.precio)}</div>`).join("")
                 : `<div class="cabeza">${iconos(i.iconos)}<h4>${i.nombre}</h4>${i.porcion ? `<span class="porcion">(${i.porcion})</span>` : ""}${precio(i.precio)}</div>`}
               ${i.descripcion ? `<p>${i.descripcion}</p>` : ""}
             </div>

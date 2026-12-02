@@ -311,7 +311,7 @@ p { margin: 0 0 1em; }
 .platillo .porcion { font-family: var(--cuerpo); font-weight: 300; font-size: max(11px, 3.2cqw); opacity: .9; white-space: nowrap; }
 .platillo .precio { font-size: max(15px, 4.8cqw); font-weight: 700; }
 .platillo p { font-family: var(--cuerpo); font-weight: 300; font-size: max(12.5px, 3.55cqw); line-height: 1.38; margin: 2.4cqw 0 0; opacity: .95; }
-.platillo .iconos svg { width: max(16px, 5cqw); height: max(16px, 5cqw); }
+.platillo .iconos svg, .platillo .iconos .ico { width: max(16px, 5cqw); height: max(16px, 5cqw); }
 .platillo .iconos { margin: 0; align-self: center; }
 /* crepas, dulces, entradas: centrado, nombre en mayúsculas */
 .platillo.centrado .info { text-align: center; }
@@ -347,7 +347,8 @@ p { margin: 0 0 1em; }
 /* Leyenda */
 .leyenda { display: flex; flex-wrap: wrap; gap: 18px 40px; margin-top: 36px; padding: 26px 32px; border-radius: var(--radio); background: var(--claro-2); font-size: 15px; }
 .leyenda div { display: flex; gap: 12px; align-items: center; max-width: 520px; }
-.leyenda svg { width: 30px; height: 30px; flex: none; }
+.leyenda svg, .leyenda .ico { width: 30px; height: 30px; flex: none; }
+.ico { display: inline-block; vertical-align: middle; background: currentColor; -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat; }
 
 /* Aviso emergente (nueva sucursal) */
 .aviso { position: fixed; inset: 0; z-index: 100; background: rgba(10,9,8,.85); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); display: none; place-items: center; padding: 24px; }
@@ -391,3 +392,7 @@ html, body { overflow-x: clip; }
 .foto-redonda, .platillo, .categoria-tarjeta, .sucursal, .tarjeta-texto, .aviso .caja {
   clip-path: inset(0 round var(--radio));
 }
+.platillo .cabeza + .cabeza { margin-top: 1.4cqw; }
+.ico-queso { --ico: url(../img/iconos/queso.png); }
+.ico-hoja { --ico: url(../img/iconos/hoja.png); }
+.ico-favorita { --ico: url(../img/iconos/favorita.png); }

@@ -6,6 +6,7 @@
    edita este archivo. El diseño se actualiza solo.
 
    iconos posibles:  "favorita"  "queso"  "hoja"
+   mas: [ {nombre, porcion, precio} ]  = renglones extra en la misma foto (ej. Limonada + Naranjada)
    estilo de tarjeta: "centrado" (crepas) o "linea" (bebidas)
    ========================================================= */
 
@@ -235,9 +236,9 @@ window.MENU = [
           { nombre: "Tisanas frappé", porcion: "350 ml", precio: 90, descripcion: "Frutos primavera: fresas, kiwi, arándano. Frutos del bosque: frambuesa, zarzamora, fresa, piña.", foto: "img/menu/frias-06.jpg" },
           { nombre: "Cold Brew", porcion: "300 ml", precio: 60, descripcion: "Vainilla o Citric (limón / naranja).", foto: "img/menu/frias-07.jpg" },
           { nombre: "Soda italiana", porcion: "350 ml", precio: 70, descripcion: "Arándano / Mandarina / Manzana verde", foto: "img/menu/frias-08.jpg" },
-          { nombre: "Limonada", porcion: "450 ml", precio: 70, descripcion: "Mineral o natural.", foto: "img/menu/frias-09.jpg" },
-          { nombre: "Naranjada", porcion: "450 ml", precio: 70, descripcion: "Mineral o natural." },
-          { nombre: "Agua fresca de horchata rosa", precio: 60 },
+          { nombre: "Limonada", porcion: "450 ml", precio: 70, foto: "img/menu/frias-09.jpg", descripcion: "Mineral o natural.",
+            mas: [{ nombre: "Naranjada", porcion: "450 ml", precio: 70 }] },
+          { nombre: "Horchata rosa", precio: 60, descripcion: "Agua fresca.", foto: "img/menu/frias-14.jpg" },
           { nombre: "Agua fresca de pepino menta", precio: 60 },
           { nombre: "Maracuyá", porcion: "450 ml", precio: 80, descripcion: "Mineral.", foto: "img/menu/frias-11.jpg" },
           { nombre: "Perrier", porcion: "330 ml", precio: 55, foto: "img/menu/frias-10.jpg" },
